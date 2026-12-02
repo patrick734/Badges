@@ -14,7 +14,7 @@ export const SITE = {
     badges: "0x1D814E08d9cE4BA5b038eda132E9e9060c7AE919" as `0x${string}` | "",
     feeVault: "0x515443D7BB93682C4Cc1b6A053F38E5a855587EB" as `0x${string}` | "",
     /** The $BDG token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xc43838f550b75d3ecb14fc8210f901ca9a44a36e" as `0x${string}` | "",
   },
 
   /** How ipfs:// images are shown. */
