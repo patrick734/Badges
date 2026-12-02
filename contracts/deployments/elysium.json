@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15381837,
+  "owner": "0x522158c20Afe9019A12F9e564dca1650E554aeaD",
+  "treasury": "0x522158c20Afe9019A12F9e564dca1650E554aeaD",
+  "BadgeFeeVault": "0x515443D7BB93682C4Cc1b6A053F38E5a855587EB",
+  "Badges": "0x1D814E08d9cE4BA5b038eda132E9e9060c7AE919",
+  "createFee": "20000000000000000",
+  "cutBps": 500
+}
